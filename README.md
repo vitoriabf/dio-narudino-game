@@ -9,7 +9,7 @@ I chose the name "Narudino Game" because I did some changes:
 1. A menu with an option to change character between Naruto, Sasuke and Dino and start game.
 2. And animation while the character jumps. (just Naruto and Sasuke have it).
 
-## How it looks with the changes now 
+## How it looks now 
 
 ### Menu
 
