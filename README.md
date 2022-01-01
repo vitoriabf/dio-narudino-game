@@ -17,4 +17,4 @@ I chose the name "Narudino Game" because I did some changes:
 
 ### In-game
 
-<img src="https://github.com/vitoriabf/dio-narudino-game/blob/main/1.png" alt="Menu's game">
+<img src="https://github.com/vitoriabf/dio-narudino-game/blob/main/2.png" alt="Menu's game">
